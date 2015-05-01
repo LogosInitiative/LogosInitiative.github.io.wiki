@@ -59,4 +59,10 @@ Much better, but it is easy to see how difficult this could prove to implement. 
 
 Here `xa` simply removes the first argument of the second word. This pushes us back into the territory of interpretation a bit. The listener must infer from this elimination that the first argument of the first predicate is taking over the combined role of runner and goer. But that is a rather easy interpretation to make. In effect, we are leaving it to the speaker and listener to infer argument types from the meanings of the predicates and mutually interpret the conjunction without being overly obtuse, nor over type-strict.
 
-If any such system were to be adopted it would likely utilize rafsi rather than whole words. We might expect something more like `klaxarbaj`. These new words would be something in between tenru, with their metaphorical interpretation but adherence to the argument structure of the head word, and lujvo, with their gestalt meaning which can lead to wider variance in arguments.
+Least we forget out original example, in addition to argument elimination, we need a way to say that an argument of one predicate is referencing the entire other predicate. This will allow us to to rephrase our first example something like (current use of `nu'a` aside),
+
+    mi pu klama nu'a pluka ti lo mi mamfa.
+
+Interestingly this become somewhat difficult to translate directly to natural language. We have created a new concept on the fly, a notion of "going-that-is-pleasing-to". Perhaps that is a sign that we have achieved something a natural language cannot.
+
+If any such system were to be adopted it might utilize rafsi rather than whole words. In that case, we might expect something more like `klabajxa` instead of `klama xa barja`. These new words would be something in between metaphorical tenru, which adhere to the argument structure of the head word, and lujvo, which can have arbitrary alteration of arguments.
